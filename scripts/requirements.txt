@@ -1,0 +1,21 @@
+# Dipendenze Python per laboratorio METIS_LARA_MINI (GPU NVIDIA 16 GB CUDA)
+# Nota: installare prima PyTorch con il proprio runtime CUDA (es. cu124/cu126/cu128)
+#   pip install torch --index-url https://download.pytorch.org/whl/cu124
+
+transformers>=5.24.0
+accelerate>=1.3.0
+peft>=0.15.0
+trl>=0.16.0
+bitsandbytes>=0.45.0
+datasets>=3.2.0
+huggingface_hub>=0.28.0
+safetensors>=0.5.0
+sentencepiece>=0.2.0
+openai>=1.60.0
+
+# Kernel accelerati opzionali (Linux / WSL2 CUDA — consigliati su Lenovo P3 Ultra G2):
+# flash-linear-attention
+# causal-conv1d
+#
+# Serving ad alte prestazioni (alternativa Docker consigliata in serve_sglang_docker.ps1):
+# sglang

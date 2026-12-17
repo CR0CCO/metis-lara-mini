@@ -1,0 +1,30 @@
+# Ambienti Python & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Output training, checkpoint, pesi modelli e cache Hugging Face
+outputs/
+checkpoints/
+models/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+.cache/
+
+# Segreti e variabili d'ambiente locali
+.env
+.env.*
+*.key
+*.pem
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
